@@ -1,0 +1,11 @@
+# Compiled Java files
+*.class
+
+# VS Code
+.vscode/
+
+# Temporary files
+tempCodeRunnerFile.java
+
+# Executables
+*.exe
